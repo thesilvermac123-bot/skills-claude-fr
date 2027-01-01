@@ -1,0 +1,41 @@
+name: Bug ou amélioration
+description: Signaler un problème, une phrase floue, ou une idée pour améliorer une skill
+title: "[Amélioration] "
+labels: ["amelioration"]
+body:
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options:
+        - Bug
+        - Phrase floue
+        - Exemple manquant
+        - Documentation
+        - Autre
+    validations:
+      required: true
+  - type: input
+    id: skill
+    attributes:
+      label: Skill ou fichier concerné
+      placeholder: skills/post-linkedin/SKILL.md
+    validations:
+      required: true
+  - type: textarea
+    id: constat
+    attributes:
+      label: Que se passe-t-il, ou que faudrait-il améliorer?
+    validations:
+      required: true
+  - type: textarea
+    id: attendu
+    attributes:
+      label: Quel résultat tu aimerais?
+    validations:
+      required: true
+  - type: textarea
+    id: contexte
+    attributes:
+      label: Contexte utile
+      description: Ta demande à Claude, la plateforme (Claude.ai, Claude Code, API), ou autre détail.
