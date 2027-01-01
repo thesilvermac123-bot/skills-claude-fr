@@ -1,0 +1,47 @@
+name: Nouvelle skill
+description: Proposer une skill utile pour entrepreneurs, coachs ou indépendants
+title: "[Skill] "
+labels: ["nouvelle-skill"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci. Décris l'idée simplement. Une skill = un travail précis.
+  - type: input
+    id: nom
+    attributes:
+      label: Nom de dossier proposé
+      description: Minuscules et tirets. Exemple: relance-facture
+      placeholder: relance-facture
+    validations:
+      required: true
+  - type: textarea
+    id: probleme
+    attributes:
+      label: Quel travail cette skill aide à faire?
+      description: Une situation réelle, comme tu la vivrais un mardi matin.
+    validations:
+      required: true
+  - type: textarea
+    id: quand
+    attributes:
+      label: Quand Claude devrait l'utiliser?
+      description: Les phrases ou demandes qui devraient déclencher la skill.
+    validations:
+      required: true
+  - type: textarea
+    id: livrable
+    attributes:
+      label: Que doit rendre Claude?
+      placeholder: Un message prêt à envoyer, une trame, 3 versions...
+    validations:
+      required: true
+  - type: checkboxes
+    id: pret
+    attributes:
+      label: Avant d'envoyer
+      options:
+        - label: J'ai vérifié qu'une skill proche n'existe pas déjà
+          required: true
+        - label: L'idée est originale, je ne copie pas un autre dépôt
+          required: true

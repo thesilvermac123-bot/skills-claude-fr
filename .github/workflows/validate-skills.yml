@@ -1,0 +1,19 @@
+name: Valider les skills
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    name: Verifier SKILL.md
+    runs-on: ubuntu-latest
+    steps:
+      - name: Recuperer le code
+        uses: actions/checkout@v4
+      - name: Preparer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Valider les skills
+        run: python scripts/validate_skills.py
